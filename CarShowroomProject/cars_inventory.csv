@@ -1,0 +1,522 @@
+Car_ID,Brand,Model,Car_Type,Fuel_Type,Transmission,Color,Year,Engine_CC,Mileage,Seating_Capacity,Price,Quantity,Status
+6051,Bentley,Continental,Crossover,Petrol,Automatic,Red,2025,3996,11,5,2383944,5,Available
+9655,Mercedes,S-Class,Crossover,Diesel,Automatic,Silver,2023,1998,18,5,1358087,5,Available
+6078,Toyota,Corolla,Sedan,Diesel,Manual,Grey,2019,2993,17,4,2167392,3,Available
+1623,BMW,X3,Crossover,EV,Automatic,Red,2025,0,447,5,3915629,1,Available
+5549,Lexus,NX,Crossover,Diesel,Automatic,Grey,2018,2993,12,7,4225562,2,Available
+9534,Mercedes,GLC,SUV,Diesel,Automatic,Blue,2024,2993,16,4,4113709,4,Available
+7379,Hummer,EV,Crossover,Hybrid,Automatic,Red,2020,3996,20,7,1515493,7,Available
+2599,Land Rover,Discovery,Crossover,Diesel,Automatic,Grey,2019,1998,12,5,3604787,8,Available
+2375,Maserati,Ghibli,Crossover,Diesel,Manual,White,2018,2993,12,5,1970393,6,Available
+7991,Mini,Countryman,Crossover,EV,Manual,Silver,2023,0,391,5,1869206,7,Available
+8278,Aston Martin,DB11,Crossover,Diesel,Automatic,Grey,2020,1998,20,4,1835876,1,Available
+9094,Aston Martin,DB11,Crossover,EV,Automatic,Red,2023,0,420,4,3520004,2,Available
+6385,Kia,Carnival,Crossover,Diesel,Automatic,White,2023,1998,16,5,3741144,0,Out of Stock
+2385,Honda,City,Sedan,EV,Automatic,Red,2024,0,377,4,1468428,5,Available
+6202,Mazda,CX-5,Crossover,Hybrid,Manual,Grey,2025,1998,18,5,4739680,9,Available
+7678,Citroen,C3,Crossover,Hybrid,Automatic,Silver,2019,1998,16,7,3000267,3,Available
+3872,BMW,X1,Crossover,Diesel,Manual,Silver,2022,2993,12,7,2025812,3,Available
+8573,BMW,X1,Crossover,Petrol,Manual,Blue,2024,3996,18,7,3524436,5,Available
+2098,Cadillac,Escalade,Crossover,Hybrid,Automatic,Blue,2020,2993,18,5,3427801,4,Available
+7900,Land Rover,Discovery,Crossover,EV,Automatic,Black,2022,0,462,5,4867828,0,Out of Stock
+3145,Tesla,Model S,Crossover,Hybrid,Automatic,Grey,2024,1998,17,4,4469933,10,Available
+8238,Lexus,ES,Crossover,Diesel,Automatic,Black,2021,1197,12,4,4336817,7,Available
+4699,Volvo,XC60,SUV,Diesel,Manual,Blue,2025,1498,11,7,1778530,1,Available
+3727,Hummer,H2,Crossover,Diesel,Manual,Blue,2022,1498,19,7,4005146,4,Available
+6927,Mercedes,S-Class,Crossover,Petrol,Manual,Grey,2018,1197,17,7,4216876,4,Available
+3225,Hummer,EV,Crossover,Diesel,Automatic,Blue,2023,2993,14,7,1424060,6,Available
+4370,Jeep,Compass,SUV,Diesel,Automatic,Silver,2020,1197,19,4,2886482,7,Available
+4970,Aston Martin,DB11,Crossover,Hybrid,Manual,Silver,2021,2993,15,4,4908323,0,Out of Stock
+6286,Maserati,Ghibli,Crossover,Hybrid,Manual,White,2019,3996,18,5,1361782,8,Available
+3018,Volkswagen,Taigun,Crossover,Diesel,Manual,White,2018,3996,14,7,1831168,8,Available
+6398,Mazda,CX-5,Crossover,EV,Automatic,Red,2024,0,407,5,1466918,0,Out of Stock
+3111,Land Rover,Defender,SUV,Petrol,Automatic,Grey,2022,1998,18,7,4319392,5,Available
+1385,Lexus,RX,Crossover,EV,Manual,Red,2024,0,393,5,2855927,9,Available
+5038,Jeep,Wrangler,Offroader,Diesel,Automatic,Red,2022,1197,13,5,1141082,0,Out of Stock
+1326,Lexus,NX,Crossover,Diesel,Manual,Blue,2025,1998,16,5,4149842,3,Available
+2415,Jeep,Wrangler,Offroader,Hybrid,Automatic,Red,2024,3996,17,4,3519590,2,Available
+6022,Volkswagen,Polo,Hatchback,Hybrid,Automatic,White,2019,1498,16,7,789405,3,Available
+5512,Honda,City,Sedan,Diesel,Manual,Silver,2022,3996,15,4,2015519,0,Out of Stock
+3626,Volkswagen,Passat,Crossover,Diesel,Automatic,White,2024,2993,10,5,2018217,2,Available
+1753,Toyota,Corolla,Sedan,Petrol,Manual,Black,2024,1998,15,4,963574,5,Available
+4249,BMW,X1,Crossover,EV,Manual,White,2018,0,437,7,3766566,7,Available
+8187,Aston Martin,DB11,Crossover,Diesel,Automatic,Blue,2019,1197,12,7,1620408,10,Available
+7701,Suzuki,Baleno,Hatchback,Diesel,Automatic,Grey,2024,1998,11,7,837941,0,Out of Stock
+3032,Hummer,H2,Crossover,Diesel,Manual,Silver,2025,1998,15,5,3075601,9,Available
+3106,Ford,Endeavour,Crossover,Petrol,Automatic,White,2021,1998,20,5,2808641,7,Available
+4677,Hummer,H2,Crossover,Petrol,Automatic,Black,2020,1998,15,5,4156462,5,Available
+8314,Tesla,Model S,Crossover,EV,Automatic,White,2022,0,350,4,4008135,2,Available
+1639,Honda,City,Sedan,Hybrid,Manual,Grey,2020,2993,10,7,1955989,5,Available
+2903,Mazda,CX-5,Crossover,Diesel,Manual,White,2021,3996,10,7,1329996,5,Available
+1543,Kia,Carnival,Crossover,Diesel,Manual,Grey,2019,3996,11,7,4809573,9,Available
+3015,GMC,Sierra,Crossover,Diesel,Automatic,Silver,2019,1998,10,4,3121712,0,Out of Stock
+2631,Audi,A4,Crossover,Diesel,Manual,Grey,2024,2993,18,5,3835913,7,Available
+9394,Volkswagen,Virtus,Crossover,Diesel,Manual,Red,2021,1498,15,4,3312154,2,Available
+3192,BMW,X3,Crossover,Petrol,Manual,Silver,2025,3996,14,5,3625380,1,Available
+9908,Audi,Q5,Crossover,Petrol,Automatic,White,2018,3996,18,4,1827445,4,Available
+8017,Jeep,Wrangler,Offroader,Hybrid,Automatic,Blue,2022,1197,16,7,4433895,5,Available
+7370,Chevrolet,Cruze,Crossover,EV,Manual,Red,2021,0,487,5,3130215,9,Available
+6050,Ford,EcoSport,Crossover,EV,Automatic,White,2022,0,426,5,3139718,2,Available
+6473,Volvo,S90,Sedan,Petrol,Automatic,White,2023,2993,13,4,1408300,8,Available
+2033,Tesla,Model S,Crossover,EV,Manual,White,2018,0,488,7,3501903,6,Available
+5350,Isuzu,D-Max,Crossover,Petrol,Manual,Grey,2021,3996,19,5,2679447,6,Available
+6737,Lexus,ES,Crossover,Petrol,Manual,Red,2021,1197,12,4,2651282,8,Available
+4038,Renault,Kwid,Hatchback,Hybrid,Automatic,Silver,2020,3996,17,5,615993,9,Available
+5789,BMW,X5,Crossover,Diesel,Manual,Red,2025,1998,14,5,1356819,1,Available
+5030,Lexus,ES,Crossover,Diesel,Automatic,White,2023,2993,15,4,3722003,0,Out of Stock
+5782,Ford,Endeavour,Crossover,Hybrid,Automatic,Silver,2023,1498,14,4,1805421,4,Available
+3702,Jeep,Compass,SUV,EV,Manual,Blue,2020,0,453,5,2791359,2,Available
+3784,Cadillac,XT5,Crossover,Diesel,Automatic,Black,2020,1498,17,4,2462929,10,Available
+6207,Kia,Carnival,Crossover,EV,Manual,Red,2020,0,323,7,4754967,9,Available
+4035,GMC,Yukon,Crossover,Petrol,Manual,Silver,2019,1498,14,5,2092109,7,Available
+1876,Suzuki,Baleno,Hatchback,EV,Manual,Black,2019,0,409,5,1036465,3,Available
+9354,Fiat,Linea,Crossover,EV,Manual,White,2024,0,433,4,3836760,7,Available
+2911,BMW,X1,Crossover,Petrol,Manual,Red,2025,1498,11,7,1603768,4,Available
+1538,Nissan,Kicks,Crossover,Hybrid,Automatic,White,2020,1197,18,4,3433155,5,Available
+3234,Audi,A4,Crossover,Hybrid,Manual,White,2023,2993,20,4,2360844,9,Available
+6079,Toyota,Camry,Sedan,Hybrid,Manual,Blue,2023,3996,14,5,2010331,10,Available
+1749,Mazda,Mazda3,Crossover,Petrol,Automatic,Black,2021,1998,10,7,1209604,9,Available
+7482,Jaguar,F-Pace,Crossover,Hybrid,Manual,Red,2019,1498,13,5,3026828,3,Available
+2319,Audi,Q3,Crossover,EV,Automatic,White,2025,0,478,4,2117748,2,Available
+7097,Bentley,Continental,Crossover,Diesel,Manual,Black,2025,1998,17,7,1544249,6,Available
+7624,Mercedes,E-Class,Crossover,Petrol,Automatic,Grey,2020,3996,20,4,3373041,2,Available
+2802,GMC,Sierra,Crossover,Diesel,Automatic,Grey,2021,3996,10,7,1709722,9,Available
+9032,Bentley,Bentayga,Crossover,Hybrid,Manual,Black,2025,3996,13,7,1861190,5,Available
+1116,Volkswagen,Taigun,Crossover,Diesel,Automatic,White,2019,2993,11,7,1994368,6,Available
+2776,Nissan,Magnite,Crossover,EV,Manual,Grey,2019,0,499,7,2228163,1,Available
+1329,Chevrolet,Beat,Crossover,EV,Automatic,Grey,2022,0,392,4,1314688,3,Available
+5056,Mercedes,S-Class,Crossover,EV,Manual,White,2022,0,443,5,3743486,6,Available
+8337,Mercedes,C-Class,Sedan,Diesel,Automatic,Blue,2025,3996,11,5,1346759,1,Available
+5296,Audi,A6,Sedan,Diesel,Automatic,Grey,2022,2993,14,5,2453987,0,Out of Stock
+1462,Renault,Kwid,Hatchback,Hybrid,Manual,Black,2024,1197,15,7,918442,7,Available
+3221,Renault,Kwid,Hatchback,Petrol,Automatic,White,2018,3996,10,4,569388,3,Available
+6006,Fiat,Punto,Crossover,Diesel,Automatic,White,2022,2993,13,5,2047704,6,Available
+4440,Honda,CR-V,Crossover,Diesel,Automatic,Silver,2022,2993,11,7,3724244,4,Available
+7059,Lexus,RX,Crossover,Diesel,Manual,Black,2021,2993,19,4,2146684,10,Available
+2876,Mazda,Mazda3,Crossover,EV,Automatic,Grey,2020,0,484,4,4539984,9,Available
+8194,Hyundai,Creta,SUV,Hybrid,Automatic,Grey,2024,1998,20,5,3028062,3,Available
+3662,Bentley,Bentayga,Crossover,Petrol,Automatic,White,2025,1197,16,4,1580463,1,Available
+6946,Lexus,ES,Crossover,Petrol,Manual,Blue,2023,2993,19,4,2005986,9,Available
+2306,Land Rover,Defender,SUV,EV,Automatic,Silver,2022,0,422,5,4198682,1,Available
+5458,Volvo,XC60,SUV,Diesel,Automatic,Silver,2022,2993,11,4,4914828,5,Available
+4003,Nissan,Magnite,Crossover,Petrol,Manual,Red,2023,2993,15,7,3616905,8,Available
+7996,Ford,Mustang,Sport,EV,Automatic,Black,2022,0,393,4,4089543,0,Out of Stock
+3266,Volvo,S90,Sedan,Hybrid,Manual,Black,2025,3996,16,5,1701433,6,Available
+9035,Cadillac,Escalade,Crossover,Diesel,Automatic,Black,2024,1197,15,4,3150753,10,Available
+9079,Aston Martin,Vantage,Sport,EV,Automatic,White,2022,0,480,4,9998385,8,Available
+6027,Hummer,H2,Crossover,Diesel,Automatic,Silver,2024,3996,18,4,3825512,6,Available
+5554,Renault,Triber,Crossover,EV,Manual,Grey,2022,0,420,7,1231309,4,Available
+5901,Aston Martin,DB11,Crossover,Hybrid,Automatic,Silver,2023,1197,20,7,1336433,4,Available
+3479,Ford,Mustang,Sport,Petrol,Automatic,White,2022,3996,20,4,10817421,8,Available
+1071,Renault,Triber,Crossover,Hybrid,Manual,Black,2025,3996,17,4,1338455,0,Out of Stock
+7716,Renault,Triber,Crossover,Diesel,Automatic,Blue,2021,2993,10,5,4102601,2,Available
+5075,Citroen,C3,Crossover,Hybrid,Automatic,Grey,2019,1998,20,4,4437339,6,Available
+8409,GMC,Yukon,Crossover,Diesel,Automatic,White,2023,1498,13,7,3642975,6,Available
+8424,GMC,Yukon,Crossover,EV,Manual,Silver,2018,0,407,7,2379579,4,Available
+3942,Maserati,Ghibli,Crossover,Hybrid,Automatic,Black,2024,1998,12,5,2342292,10,Available
+6550,Mini,Cooper,Convertible,Petrol,Manual,Silver,2023,1998,18,4,16994604,9,Available
+1590,BMW,X1,Crossover,Diesel,Automatic,Red,2024,1197,18,4,3991981,6,Available
+4061,Mazda,Mazda3,Crossover,Hybrid,Manual,Silver,2022,3996,11,7,4662791,1,Available
+3213,Lexus,NX,Crossover,Hybrid,Automatic,Grey,2024,1498,10,5,4716780,1,Available
+5111,Aston Martin,Vantage,Sport,Hybrid,Manual,Grey,2024,1998,18,7,14341276,2,Available
+8832,Lexus,NX,Crossover,Petrol,Automatic,Blue,2025,1498,18,7,1249395,1,Available
+1548,Audi,Q7,SUV,EV,Automatic,Blue,2019,0,323,7,1582378,7,Available
+8559,Jaguar,XE,Crossover,Hybrid,Manual,Blue,2019,1998,13,5,4057061,7,Available
+7969,Volkswagen,Passat,Crossover,Petrol,Manual,Blue,2024,2993,19,5,2956831,2,Available
+6358,Mini,Countryman,Crossover,Diesel,Manual,Silver,2022,1498,20,4,1421948,0,Out of Stock
+9245,Aston Martin,Vantage,Sport,Hybrid,Manual,Black,2025,1498,20,4,5079284,4,Available
+3965,Cadillac,XT5,Crossover,Petrol,Manual,White,2023,2993,20,5,3127820,8,Available
+4777,BMW,5 Series,Crossover,Hybrid,Manual,Blue,2024,1197,14,5,4469124,0,Out of Stock
+8257,Hummer,EV,Crossover,Hybrid,Automatic,Red,2025,1197,14,7,2242723,6,Available
+5227,BMW,X3,Crossover,EV,Manual,Black,2023,0,442,4,2976186,3,Available
+9876,Fiat,Punto,Crossover,Petrol,Automatic,Silver,2022,3996,11,4,2735029,4,Available
+6969,Volvo,XC60,SUV,Petrol,Manual,Silver,2023,2993,20,5,4863051,1,Available
+3827,GMC,Yukon,Crossover,Diesel,Manual,Silver,2020,3996,19,4,4803527,2,Available
+2392,Lexus,ES,Crossover,Petrol,Automatic,Red,2021,1197,18,5,1304964,10,Available
+3615,Renault,Duster,Crossover,Hybrid,Automatic,Red,2024,1998,10,7,3312825,6,Available
+4831,Maserati,Ghibli,Crossover,Hybrid,Manual,Red,2018,2993,20,5,1260121,9,Available
+6171,Tesla,Model 3,Crossover,EV,Manual,Red,2021,0,376,5,2989907,3,Available
+5086,Toyota,Fortuner,SUV,EV,Automatic,Red,2018,0,424,7,2268379,0,Out of Stock
+6812,Suzuki,Brezza,Crossover,EV,Automatic,Blue,2019,0,390,4,3814751,2,Available
+3807,Isuzu,MU-X,Crossover,Petrol,Automatic,White,2021,1197,17,7,3945585,3,Available
+9959,Volkswagen,Virtus,Crossover,Hybrid,Automatic,Silver,2025,1498,18,5,2366214,6,Available
+9225,Citroen,C5 Aircross,Crossover,Diesel,Automatic,White,2024,2993,14,4,3712365,5,Available
+3516,GMC,Yukon,Crossover,Diesel,Manual,Blue,2022,3996,13,7,1349679,9,Available
+3976,Hummer,H2,Crossover,EV,Manual,Grey,2018,0,425,4,1202412,8,Available
+1403,Isuzu,MU-X,Crossover,Hybrid,Manual,Red,2020,2993,17,5,1558952,9,Available
+2433,Tesla,Model S,Crossover,Diesel,Automatic,White,2024,1998,18,7,4061847,8,Available
+8725,Isuzu,MU-X,Crossover,Petrol,Automatic,Black,2024,1197,16,5,4655850,9,Available
+9311,Suzuki,Ciaz,Crossover,EV,Manual,Blue,2019,0,395,4,3794539,10,Available
+2232,Mitsubishi,Outlander,Crossover,Petrol,Automatic,Blue,2023,1998,18,4,1885045,5,Available
+7115,Audi,Q3,Crossover,Diesel,Automatic,Silver,2018,3996,14,7,3884946,1,Available
+9312,Cadillac,XT5,Crossover,Petrol,Manual,White,2024,3996,18,4,4625580,5,Available
+7505,Nissan,Magnite,Crossover,Petrol,Automatic,Red,2023,3996,17,5,3900231,5,Available
+4945,Suzuki,Baleno,Hatchback,Diesel,Manual,Black,2021,3996,10,7,1110821,1,Available
+9666,Cadillac,XT5,Crossover,Hybrid,Automatic,Silver,2024,1498,19,4,3780787,2,Available
+3094,Mazda,Mazda3,Crossover,Diesel,Manual,Black,2019,2993,14,4,2417933,5,Available
+3788,Toyota,Hilux,Crossover,Hybrid,Automatic,Grey,2025,1998,20,5,3451986,10,Available
+5813,Tesla,Model S,Crossover,Petrol,Manual,White,2023,1197,20,7,2051118,5,Available
+5143,BMW,X3,Crossover,Petrol,Manual,White,2018,1498,12,7,2905001,2,Available
+8985,Aston Martin,Vantage,Sport,Petrol,Automatic,Red,2018,1998,15,4,9622097,4,Available
+6394,Chevrolet,Cruze,Crossover,Petrol,Automatic,White,2024,1498,14,4,3282317,4,Available
+2766,Audi,A4,Crossover,Hybrid,Manual,Silver,2021,2993,18,4,1610032,8,Available
+6996,Mitsubishi,Outlander,Crossover,Diesel,Automatic,Grey,2025,1197,20,7,4478015,8,Available
+3904,Volvo,XC40,Crossover,Diesel,Manual,Black,2020,2993,20,7,4829837,7,Available
+9843,Mercedes,GLA,Crossover,Diesel,Automatic,Blue,2021,1197,11,5,1257636,0,Out of Stock
+1651,Renault,Kwid,Hatchback,Petrol,Automatic,Black,2020,1998,13,5,1169195,6,Available
+5528,BMW,X1,Crossover,Diesel,Automatic,White,2019,3996,19,4,3923986,5,Available
+1507,Volvo,XC60,SUV,Petrol,Manual,Silver,2024,1498,17,7,3640910,3,Available
+4975,Nissan,Kicks,Crossover,Diesel,Automatic,Black,2025,1498,19,7,3182698,10,Available
+7018,Mercedes,GLC,SUV,Petrol,Automatic,Grey,2019,2993,16,4,3620195,5,Available
+3659,Chevrolet,Beat,Crossover,Diesel,Automatic,Grey,2018,3996,12,5,4284244,4,Available
+2738,Mitsubishi,Pajero,Crossover,Diesel,Manual,Blue,2025,3996,20,5,1812154,5,Available
+5517,Chevrolet,Beat,Crossover,Hybrid,Manual,Red,2021,1197,15,5,2620746,1,Available
+8263,Hummer,H2,Crossover,Hybrid,Manual,Grey,2022,1197,10,5,3341892,5,Available
+2662,Honda,City,Sedan,Petrol,Automatic,White,2023,2993,18,5,2097222,10,Available
+3334,Aston Martin,DB11,Crossover,EV,Automatic,Blue,2022,0,460,5,2643270,4,Available
+8064,Kia,EV6,Crossover,Petrol,Automatic,Blue,2020,1197,10,5,2829655,4,Available
+3673,Fiat,Linea,Crossover,EV,Automatic,White,2020,0,422,4,2214060,3,Available
+4428,Jeep,Wrangler,Offroader,Diesel,Automatic,White,2023,2993,19,7,1048992,2,Available
+8921,Suzuki,Swift,Hatchback,Diesel,Manual,Silver,2023,1498,12,4,1152891,4,Available
+8399,Maserati,Levante,Crossover,EV,Manual,Red,2020,0,487,4,4692591,9,Available
+9475,Mazda,Mazda3,Crossover,EV,Automatic,Red,2025,0,310,7,4486844,6,Available
+5850,Aston Martin,DB11,Crossover,Diesel,Manual,Silver,2020,1998,13,4,3055559,5,Available
+1665,Nissan,Kicks,Crossover,Petrol,Manual,Red,2020,2993,10,4,4969465,3,Available
+6256,Suzuki,Swift,Hatchback,Hybrid,Automatic,Silver,2025,1998,11,7,1053502,10,Available
+6323,Tesla,Model 3,Crossover,Hybrid,Automatic,White,2021,1197,20,7,3600787,2,Available
+1599,Mitsubishi,Pajero,Crossover,Hybrid,Manual,Black,2021,1498,20,4,4425782,10,Available
+9945,Audi,A4,Crossover,EV,Automatic,Grey,2023,0,435,4,4548387,5,Available
+5042,Hyundai,Creta,SUV,Petrol,Automatic,Red,2022,3996,16,4,2261406,3,Available
+8983,Bentley,Bentayga,Crossover,EV,Automatic,Grey,2024,0,452,5,1217893,7,Available
+1930,Mitsubishi,Outlander,Crossover,EV,Automatic,Grey,2023,0,332,7,2354713,9,Available
+9728,Fiat,Linea,Crossover,Hybrid,Automatic,Red,2024,1197,11,4,2532278,3,Available
+4884,Hyundai,Creta,SUV,Petrol,Automatic,Blue,2019,1498,19,7,4355295,1,Available
+9777,Cadillac,Escalade,Crossover,Petrol,Manual,Grey,2022,1197,13,4,4067520,6,Available
+1094,Kia,Seltos,Crossover,Hybrid,Manual,Silver,2022,3996,14,7,3912825,0,Out of Stock
+3379,Toyota,Innova,Crossover,Diesel,Manual,White,2021,2993,16,5,3483545,2,Available
+1483,Citroen,C3,Crossover,Petrol,Automatic,Black,2019,3996,14,5,2072703,9,Available
+5356,Tesla,Model 3,Crossover,Hybrid,Manual,Red,2020,1498,14,5,4020079,1,Available
+3077,Isuzu,MU-X,Crossover,Diesel,Manual,Black,2023,1197,17,7,3075823,7,Available
+6127,Cadillac,Escalade,Crossover,Petrol,Manual,Silver,2018,1498,19,7,2065814,10,Available
+7910,Citroen,C5 Aircross,Crossover,Hybrid,Automatic,Blue,2018,1998,13,4,3831635,7,Available
+7292,Volkswagen,Taigun,Crossover,EV,Manual,Blue,2022,0,362,5,4691647,6,Available
+3696,Ford,Endeavour,Crossover,EV,Automatic,Red,2020,0,424,4,2043195,2,Available
+1443,Kia,Sonet,Crossover,Petrol,Automatic,Black,2021,2993,12,4,2985590,6,Available
+2028,Kia,Seltos,Crossover,EV,Automatic,Silver,2022,0,485,4,3143824,2,Available
+2930,Ford,Endeavour,Crossover,Petrol,Automatic,Black,2021,1197,18,7,1775088,3,Available
+2376,Volkswagen,Taigun,Crossover,Petrol,Manual,Black,2022,1498,18,5,4145467,0,Out of Stock
+1682,Nissan,Kicks,Crossover,Hybrid,Manual,Grey,2019,2993,14,5,2960170,9,Available
+2675,Mercedes,C-Class,Sedan,Petrol,Manual,Black,2022,1197,11,5,2058620,10,Available
+7067,BMW,X1,Crossover,Hybrid,Manual,Black,2022,1498,14,5,4293445,9,Available
+4357,Toyota,Corolla,Sedan,Diesel,Manual,Red,2021,1498,13,7,1439749,9,Available
+7519,Toyota,Camry,Sedan,Hybrid,Automatic,Blue,2023,1498,12,7,1331418,9,Available
+4555,Mazda,Mazda3,Crossover,Diesel,Manual,Black,2021,1998,13,4,2187631,1,Available
+8612,GMC,Yukon,Crossover,Hybrid,Automatic,Silver,2020,3996,11,5,4416819,0,Out of Stock
+7681,Volvo,S90,Sedan,Diesel,Manual,Blue,2025,1197,19,7,1160622,0,Out of Stock
+8030,Chevrolet,Beat,Crossover,EV,Automatic,Black,2023,0,459,5,3100153,10,Available
+5441,Honda,Amaze,Crossover,Petrol,Manual,White,2025,1197,14,5,3020696,8,Available
+2689,Isuzu,D-Max,Crossover,Diesel,Automatic,Red,2022,1998,20,4,4319665,4,Available
+8133,Hyundai,i20,Hatchback,Hybrid,Manual,Grey,2018,3996,19,5,1178639,6,Available
+4601,Mazda,Mazda3,Crossover,Hybrid,Automatic,White,2019,1498,10,4,2500100,2,Available
+9692,Mitsubishi,Pajero,Crossover,Petrol,Manual,Silver,2025,1197,16,7,3717895,10,Available
+6374,Lexus,ES,Crossover,Hybrid,Manual,Blue,2025,2993,11,4,2885359,7,Available
+8636,Renault,Duster,Crossover,Diesel,Manual,White,2025,3996,14,5,1672378,2,Available
+3819,Renault,Duster,Crossover,EV,Manual,Black,2025,0,341,4,2775238,2,Available
+2847,Chevrolet,Trailblazer,Crossover,Hybrid,Automatic,Silver,2023,1498,15,5,4285569,0,Out of Stock
+9487,Bentley,Bentayga,Crossover,EV,Automatic,Grey,2018,0,431,5,1394244,7,Available
+3629,Suzuki,Swift,Hatchback,Hybrid,Manual,Grey,2025,1197,11,4,1011417,4,Available
+6897,Ford,Endeavour,Crossover,Hybrid,Automatic,Silver,2024,1197,20,7,3538931,3,Available
+2248,Hummer,EV,Crossover,Diesel,Automatic,White,2025,1998,15,5,4331557,9,Available
+4813,Hyundai,i20,Hatchback,Hybrid,Manual,Black,2019,3996,14,5,922804,9,Available
+2417,Land Rover,Discovery,Crossover,Hybrid,Automatic,Grey,2022,2993,10,5,2016187,7,Available
+3248,Maserati,Ghibli,Crossover,Hybrid,Automatic,White,2022,1998,11,7,2097886,8,Available
+7527,Jaguar,XF,Crossover,Hybrid,Manual,Blue,2021,1498,20,4,4474679,2,Available
+5022,Land Rover,Defender,SUV,Hybrid,Automatic,Grey,2025,1498,20,7,3880987,4,Available
+3362,Fiat,Punto,Crossover,Diesel,Manual,Red,2018,1998,16,5,2438553,8,Available
+7744,Renault,Kwid,Hatchback,EV,Automatic,Black,2019,0,420,5,988000,10,Available
+2073,Jaguar,XF,Crossover,Petrol,Automatic,Red,2022,1998,20,7,2982510,9,Available
+4188,Aston Martin,Vantage,Sport,EV,Manual,Black,2019,0,483,7,14872005,2,Available
+9686,Lexus,NX,Crossover,Diesel,Automatic,Grey,2018,1197,16,4,2986333,5,Available
+6803,Toyota,Innova,Crossover,Hybrid,Manual,Red,2018,2993,18,4,4511758,4,Available
+6219,Volvo,XC40,Crossover,Hybrid,Manual,Blue,2018,3996,20,7,3479757,10,Available
+2929,Isuzu,D-Max,Crossover,Diesel,Automatic,Grey,2023,3996,11,5,3915706,4,Available
+2904,Audi,A4,Crossover,Diesel,Manual,Grey,2019,3996,14,5,2239096,2,Available
+9947,Hummer,EV,Crossover,EV,Automatic,Grey,2019,0,317,4,4957983,10,Available
+9852,Renault,Kwid,Hatchback,Petrol,Automatic,Grey,2024,1498,14,4,561904,4,Available
+3074,Volkswagen,Virtus,Crossover,EV,Automatic,Blue,2018,0,403,5,4025457,9,Available
+4466,Honda,CR-V,Crossover,Petrol,Automatic,Red,2023,3996,13,5,4872069,3,Available
+7162,Hyundai,Tucson,Crossover,Hybrid,Automatic,White,2018,1998,14,5,3471211,5,Available
+9264,Maserati,Levante,Crossover,Hybrid,Manual,Grey,2023,1998,11,7,2809954,6,Available
+4025,Citroen,C3,Crossover,EV,Automatic,Grey,2022,0,434,4,4284787,4,Available
+5855,Hummer,H2,Crossover,Petrol,Manual,Black,2020,1998,15,5,4183464,6,Available
+2600,Bentley,Bentayga,Crossover,Petrol,Automatic,Red,2022,1197,13,4,2891145,2,Available
+3992,Mitsubishi,Outlander,Crossover,EV,Manual,Silver,2025,0,320,7,4698125,7,Available
+6357,Jaguar,XE,Crossover,Petrol,Automatic,Blue,2024,3996,16,7,3481334,0,Out of Stock
+5705,Ford,Mustang,Sport,Hybrid,Manual,Silver,2019,1998,19,4,3642740,0,Out of Stock
+4981,Bentley,Continental,Crossover,EV,Automatic,Red,2025,0,500,5,4417540,8,Available
+6718,Aston Martin,Vantage,Sport,EV,Automatic,White,2021,0,346,7,6208881,10,Available
+1189,Toyota,Fortuner,SUV,EV,Automatic,Grey,2023,0,319,7,3447629,8,Available
+8513,Aston Martin,DB11,Crossover,Hybrid,Manual,Silver,2018,1197,14,5,2332906,4,Available
+4095,Tesla,Model S,Crossover,Petrol,Automatic,Blue,2019,1197,10,5,3567922,3,Available
+8176,Volvo,XC60,SUV,Hybrid,Automatic,Silver,2021,1498,12,5,2723894,9,Available
+7444,Tesla,Model S,Crossover,Hybrid,Automatic,White,2021,3996,11,4,2400231,8,Available
+5697,Renault,Duster,Crossover,Diesel,Manual,White,2023,2993,16,5,1632267,0,Out of Stock
+7861,Suzuki,Swift,Hatchback,Petrol,Automatic,Red,2022,1498,19,4,1079904,7,Available
+2682,Chevrolet,Trailblazer,Crossover,Diesel,Automatic,Red,2022,1498,19,7,2466603,2,Available
+8108,Suzuki,Ciaz,Crossover,Diesel,Manual,Black,2021,3996,18,5,2870090,10,Available
+3328,Suzuki,Baleno,Hatchback,Hybrid,Automatic,Silver,2022,3996,12,5,971195,4,Available
+4802,GMC,Yukon,Crossover,Diesel,Manual,Red,2018,3996,10,5,2707604,5,Available
+5671,Mitsubishi,Pajero,Crossover,Diesel,Manual,White,2019,3996,11,4,1654253,8,Available
+1887,Renault,Kwid,Hatchback,EV,Automatic,White,2021,0,351,5,873240,9,Available
+8657,Suzuki,Ciaz,Crossover,Hybrid,Automatic,Red,2025,1197,16,7,2964560,1,Available
+4401,BMW,5 Series,Crossover,Diesel,Automatic,Blue,2020,1498,11,4,2399800,4,Available
+9871,Suzuki,Swift,Hatchback,Diesel,Manual,White,2023,2993,16,5,1071310,3,Available
+2546,Kia,Seltos,Crossover,Petrol,Manual,Blue,2025,1197,16,4,4020068,9,Available
+6799,Jeep,Wrangler,Offroader,Hybrid,Manual,Silver,2025,1498,11,4,1293559,5,Available
+7976,Mini,Cooper,Convertible,EV,Manual,Grey,2019,0,400,5,11043011,5,Available
+7153,Tesla,Model S,Crossover,Hybrid,Manual,Red,2022,1998,14,4,2242847,2,Available
+2674,Nissan,GT-R,Crossover,Hybrid,Automatic,Silver,2020,1197,17,7,4488248,7,Available
+7610,Kia,Carnival,Crossover,Diesel,Automatic,Red,2025,1197,10,7,4757204,10,Available
+4110,Honda,CR-V,Crossover,Diesel,Automatic,Red,2021,2993,16,4,4396868,10,Available
+9497,Maserati,Ghibli,Crossover,Hybrid,Automatic,Silver,2019,1498,20,7,3967366,9,Available
+3896,Maserati,Levante,Crossover,Petrol,Manual,White,2018,1197,10,5,3357712,1,Available
+9398,Kia,Seltos,Crossover,Hybrid,Manual,White,2025,3996,17,4,3852821,8,Available
+6198,Jaguar,XF,Crossover,EV,Manual,Red,2025,0,373,5,1728127,0,Out of Stock
+3137,Cadillac,XT5,Crossover,EV,Manual,White,2022,0,353,4,3554653,3,Available
+2852,Bentley,Bentayga,Crossover,Petrol,Automatic,Black,2023,1498,13,7,4490058,10,Available
+9764,Cadillac,Escalade,Crossover,EV,Automatic,Black,2020,0,320,4,2531559,3,Available
+8570,Aston Martin,DB11,Crossover,EV,Automatic,Red,2018,0,403,4,2068840,2,Available
+7183,Cadillac,Escalade,Crossover,Hybrid,Manual,White,2018,3996,16,7,2989920,10,Available
+7504,Kia,EV6,Crossover,Diesel,Manual,Black,2025,1197,18,4,3461984,1,Available
+3232,Cadillac,Escalade,Crossover,EV,Manual,Grey,2022,0,319,7,3910434,5,Available
+4516,Audi,Q5,Crossover,Hybrid,Automatic,Blue,2024,1197,11,4,1689745,9,Available
+2206,Cadillac,XT5,Crossover,Diesel,Automatic,Grey,2023,3996,15,5,2070197,6,Available
+1497,Land Rover,Range Rover,SUV,Petrol,Automatic,White,2025,1498,15,5,2681404,5,Available
+2954,Citroen,C5 Aircross,Crossover,EV,Manual,Blue,2019,0,498,4,4166075,5,Available
+4989,Ford,Mustang,Sport,Diesel,Manual,White,2019,1498,11,7,11785317,4,Available
+3412,Aston Martin,Vantage,Sport,EV,Manual,Black,2025,0,344,4,6192902,6,Available
+7974,Cadillac,XT5,Crossover,Petrol,Manual,Black,2025,1197,16,4,3099352,5,Available
+8691,GMC,Sierra,Crossover,EV,Manual,Red,2023,0,486,5,3419959,6,Available
+2253,Tesla,Model S,Crossover,Diesel,Automatic,Red,2018,3996,10,4,2992638,10,Available
+1959,Land Rover,Defender,SUV,Diesel,Manual,Silver,2025,3996,12,4,2279227,3,Available
+4736,Tesla,Model X,Crossover,EV,Manual,Grey,2022,0,340,7,1410916,5,Available
+4628,Bentley,Continental,Crossover,Diesel,Automatic,Red,2022,3996,19,4,4184046,7,Available
+2722,Volvo,XC60,SUV,EV,Automatic,Blue,2019,0,485,7,2869371,3,Available
+7131,Maserati,Levante,Crossover,Diesel,Manual,White,2020,1998,18,7,1337974,8,Available
+6095,BMW,X5,Crossover,Diesel,Manual,Grey,2021,1197,20,4,4104596,1,Available
+8166,Hummer,H2,Crossover,Petrol,Automatic,Red,2023,1197,18,5,1560979,6,Available
+2881,Renault,Kwid,Hatchback,Petrol,Manual,Grey,2021,1197,20,7,673706,3,Available
+9121,Kia,Sonet,Crossover,EV,Manual,Red,2024,0,359,5,4342347,4,Available
+1330,Chevrolet,Trailblazer,Crossover,Hybrid,Automatic,Grey,2021,3996,19,5,3001262,9,Available
+8794,Toyota,Innova,Crossover,EV,Automatic,Silver,2024,0,322,5,3240333,6,Available
+8723,Audi,A4,Crossover,Hybrid,Manual,Blue,2018,1998,20,4,1417100,8,Available
+8408,Citroen,C5 Aircross,Crossover,Petrol,Manual,Blue,2020,1197,19,5,4322516,4,Available
+2543,Lexus,ES,Crossover,EV,Automatic,Red,2020,0,485,5,2041415,1,Available
+3903,Kia,EV6,Crossover,Diesel,Manual,Red,2023,1498,19,7,3864168,2,Available
+8027,BMW,X3,Crossover,Petrol,Manual,Black,2023,2993,19,7,4662872,6,Available
+1902,Jaguar,F-Pace,Crossover,Diesel,Automatic,Black,2019,1998,16,4,4265244,2,Available
+7837,Kia,Carnival,Crossover,Hybrid,Manual,Blue,2021,1498,19,5,3203591,0,Out of Stock
+2188,Mitsubishi,Pajero,Crossover,EV,Manual,White,2021,0,483,7,1457626,3,Available
+1687,Mitsubishi,Outlander,Crossover,Petrol,Automatic,Blue,2025,2993,10,4,2913590,3,Available
+1531,Land Rover,Defender,SUV,Diesel,Manual,Red,2025,2993,14,5,3362517,10,Available
+8574,Nissan,Magnite,Crossover,Hybrid,Automatic,Silver,2025,3996,16,7,1239345,5,Available
+4214,Mazda,Mazda3,Crossover,Petrol,Manual,White,2023,1498,10,4,3873467,7,Available
+1828,Kia,Carnival,Crossover,EV,Automatic,Silver,2025,0,474,4,3982692,7,Available
+8670,Mitsubishi,Pajero,Crossover,Diesel,Automatic,Grey,2019,2993,12,5,4596138,0,Out of Stock
+5742,Isuzu,D-Max,Crossover,EV,Automatic,Grey,2024,0,303,4,2007501,5,Available
+7625,Aston Martin,DB11,Crossover,Diesel,Manual,Blue,2018,3996,18,4,1782138,6,Available
+9662,BMW,X5,Crossover,Hybrid,Manual,Red,2021,1498,10,5,3265309,3,Available
+5263,Suzuki,Brezza,Crossover,Hybrid,Manual,Black,2025,1998,11,4,2670435,9,Available
+9239,Mazda,CX-5,Crossover,Diesel,Automatic,Blue,2019,2993,18,5,1773244,4,Available
+3589,Toyota,Hilux,Crossover,EV,Manual,Red,2025,0,363,5,3978052,1,Available
+4512,Suzuki,Ciaz,Crossover,Hybrid,Manual,White,2018,1498,13,5,4620384,7,Available
+3794,Volvo,XC60,SUV,Diesel,Automatic,White,2025,1998,13,4,3129088,7,Available
+2744,Maserati,Ghibli,Crossover,Hybrid,Manual,White,2024,1998,11,5,1981955,7,Available
+1778,Bentley,Bentayga,Crossover,EV,Automatic,Grey,2019,0,471,4,3864276,7,Available
+6933,Renault,Triber,Crossover,EV,Manual,Red,2019,0,359,4,3694872,6,Available
+2952,Audi,A6,Sedan,Hybrid,Automatic,Red,2019,2993,16,4,1091234,0,Out of Stock
+2214,Lexus,ES,Crossover,Hybrid,Automatic,Blue,2024,2993,16,7,1415914,8,Available
+4898,Mazda,Mazda3,Crossover,Hybrid,Automatic,Grey,2025,2993,19,4,4467716,2,Available
+4809,Suzuki,Ciaz,Crossover,Petrol,Manual,Blue,2020,1998,11,4,4521665,7,Available
+4018,Jaguar,XE,Crossover,EV,Manual,White,2018,0,308,4,4215903,0,Out of Stock
+9231,Fiat,Linea,Crossover,Diesel,Manual,White,2022,1197,11,5,4039675,6,Available
+7140,Volkswagen,Polo,Hatchback,Petrol,Manual,Blue,2021,1197,18,4,668733,7,Available
+1285,Nissan,Kicks,Crossover,Diesel,Manual,Grey,2025,1498,13,4,3874420,4,Available
+3936,Honda,CR-V,Crossover,EV,Manual,Silver,2025,0,356,4,2283531,6,Available
+4459,Citroen,C5 Aircross,Crossover,Hybrid,Manual,Blue,2021,3996,14,4,1324398,0,Out of Stock
+4986,Cadillac,Escalade,Crossover,Petrol,Automatic,Grey,2019,1197,12,4,4949063,2,Available
+4494,Nissan,Kicks,Crossover,Hybrid,Automatic,White,2025,1498,14,7,3591386,0,Out of Stock
+7953,Hummer,H2,Crossover,Petrol,Automatic,Red,2023,1998,13,5,1296221,0,Out of Stock
+2151,Jeep,Compass,SUV,Petrol,Manual,Red,2022,1498,13,4,4139630,7,Available
+7107,Volkswagen,Taigun,Crossover,Hybrid,Automatic,Blue,2025,1197,11,4,2565723,8,Available
+5034,Maserati,Levante,Crossover,Petrol,Manual,Silver,2025,2993,11,4,4373997,1,Available
+3947,Audi,A4,Crossover,Petrol,Manual,Black,2018,1998,20,5,2759891,1,Available
+6475,Volvo,XC60,SUV,Diesel,Manual,Black,2025,1998,14,7,1462473,10,Available
+2223,Ford,Mustang,Sport,EV,Manual,Silver,2025,0,358,7,13628457,1,Available
+5638,Mitsubishi,Pajero,Crossover,Petrol,Automatic,White,2023,2993,12,5,2076079,8,Available
+9458,Suzuki,Baleno,Hatchback,Hybrid,Automatic,Grey,2023,3996,14,4,501440,4,Available
+4044,Maserati,Levante,Crossover,Petrol,Manual,White,2024,1197,12,4,1281015,6,Available
+8288,Land Rover,Defender,SUV,EV,Manual,Grey,2019,0,373,7,3933196,7,Available
+2396,Bentley,Continental,Crossover,EV,Manual,Black,2021,0,433,4,1620564,4,Available
+7707,Audi,Q3,Crossover,Petrol,Manual,Red,2022,1197,19,5,2039121,10,Available
+9865,Isuzu,D-Max,Crossover,Petrol,Automatic,Blue,2022,3996,19,7,3581606,4,Available
+6603,Ford,EcoSport,Crossover,Petrol,Automatic,Silver,2019,2993,10,5,2914606,0,Out of Stock
+1073,Suzuki,Brezza,Crossover,Diesel,Automatic,Grey,2025,1498,20,5,3505716,0,Out of Stock
+7191,Honda,CR-V,Crossover,Diesel,Manual,Black,2018,1197,17,7,4297605,2,Available
+9733,Jaguar,XF,Crossover,Petrol,Automatic,White,2024,1998,11,4,1399203,10,Available
+3685,Mini,Countryman,Crossover,Petrol,Manual,Grey,2021,1197,17,7,2054112,10,Available
+8142,Suzuki,Swift,Hatchback,EV,Automatic,Grey,2025,0,484,7,922585,0,Out of Stock
+4009,Maserati,Levante,Crossover,Hybrid,Manual,Black,2024,1498,16,7,2516854,2,Available
+7995,Mercedes,S-Class,Crossover,Petrol,Manual,Blue,2023,1998,20,5,4343960,1,Available
+7111,Bentley,Bentayga,Crossover,Petrol,Automatic,Red,2023,1998,12,4,3409507,2,Available
+4547,Aston Martin,Vantage,Sport,Petrol,Automatic,Grey,2025,1197,14,5,14939355,6,Available
+4468,Renault,Triber,Crossover,Hybrid,Manual,White,2019,1998,14,5,3921975,5,Available
+1933,Aston Martin,DB11,Crossover,Diesel,Automatic,Grey,2023,1998,16,4,1671787,7,Available
+4806,Tesla,Model X,Crossover,Hybrid,Automatic,Silver,2022,1498,20,7,1584284,6,Available
+5642,Ford,Mustang,Sport,Diesel,Manual,Black,2024,1498,17,5,14072872,3,Available
+7089,GMC,Sierra,Crossover,Diesel,Manual,Blue,2022,1998,14,5,4289299,9,Available
+5976,Citroen,C3,Crossover,Petrol,Automatic,Grey,2023,1998,10,7,1379042,1,Available
+4874,Mazda,Mazda3,Crossover,Diesel,Manual,Blue,2024,2993,14,7,4389701,0,Out of Stock
+8965,Hummer,H2,Crossover,EV,Automatic,Red,2020,0,338,5,3784989,8,Available
+9149,Ford,EcoSport,Crossover,Petrol,Manual,White,2022,1498,17,4,4053624,8,Available
+6637,Suzuki,Baleno,Hatchback,Hybrid,Automatic,Silver,2018,1498,18,5,584208,10,Available
+8360,Jeep,Wrangler,Offroader,Petrol,Manual,Silver,2022,1998,12,4,1275623,5,Available
+9490,Ford,Mustang,Sport,EV,Manual,Silver,2022,0,438,5,9856304,6,Available
+1038,Jeep,Compass,SUV,Hybrid,Automatic,White,2025,1498,12,7,3451217,7,Available
+9816,Honda,Amaze,Crossover,Petrol,Automatic,Black,2019,3996,12,4,4096275,1,Available
+1598,Volvo,XC60,SUV,Hybrid,Automatic,Black,2025,1998,17,7,3156018,10,Available
+9348,Volvo,XC40,Crossover,EV,Automatic,Black,2019,0,416,7,2592278,5,Available
+7528,Honda,Civic,Sedan,Diesel,Manual,Silver,2022,1498,19,4,939954,3,Available
+5522,Citroen,C3,Crossover,EV,Automatic,Grey,2023,0,435,7,4787050,8,Available
+6456,Isuzu,D-Max,Crossover,Diesel,Manual,Silver,2018,1998,19,7,3142700,8,Available
+8579,Mitsubishi,Pajero,Crossover,Diesel,Manual,Blue,2020,2993,13,4,4322655,1,Available
+7531,Kia,Sonet,Crossover,Diesel,Automatic,Black,2021,1498,17,7,4004938,6,Available
+7555,Citroen,C5 Aircross,Crossover,Hybrid,Manual,Grey,2018,1197,20,4,4646268,5,Available
+3657,GMC,Yukon,Crossover,Diesel,Automatic,White,2018,3996,12,4,3998271,4,Available
+9252,Jeep,Wrangler,Offroader,Petrol,Automatic,Silver,2024,1998,20,5,2142570,5,Available
+9677,Nissan,Magnite,Crossover,EV,Manual,White,2023,0,393,4,3214331,6,Available
+6936,Fiat,Linea,Crossover,Diesel,Manual,Silver,2024,1197,12,5,2812265,1,Available
+5049,Jaguar,F-Pace,Crossover,Hybrid,Automatic,Black,2019,1197,15,7,1274466,1,Available
+7449,Mitsubishi,Pajero,Crossover,EV,Automatic,Blue,2024,0,401,4,1426067,2,Available
+7700,Mini,Countryman,Crossover,Diesel,Automatic,Silver,2025,1498,15,4,3164444,3,Available
+2462,Maserati,Levante,Crossover,Hybrid,Manual,Grey,2024,3996,17,5,4686769,8,Available
+7600,Mitsubishi,Outlander,Crossover,EV,Manual,Black,2019,0,473,7,3234627,9,Available
+9112,Mazda,CX-5,Crossover,Petrol,Automatic,Grey,2020,2993,15,7,3549462,5,Available
+2812,Land Rover,Discovery,Crossover,EV,Automatic,White,2019,0,350,4,4316821,2,Available
+8935,GMC,Yukon,Crossover,Petrol,Manual,White,2020,2993,11,5,1582615,3,Available
+3451,Jeep,Compass,SUV,Petrol,Automatic,Grey,2023,1998,20,7,3067300,7,Available
+6452,GMC,Sierra,Crossover,Petrol,Automatic,Blue,2018,1197,17,5,4081667,8,Available
+6523,Citroen,C3,Crossover,EV,Automatic,Grey,2019,0,470,7,2821269,5,Available
+7630,Mazda,CX-5,Crossover,EV,Manual,Black,2020,0,324,4,1992469,5,Available
+8501,Suzuki,Brezza,Crossover,EV,Manual,Blue,2021,0,383,7,1858276,9,Available
+5828,Maserati,Ghibli,Crossover,Petrol,Automatic,Grey,2025,2993,16,4,3826343,1,Available
+3337,Suzuki,Swift,Hatchback,Hybrid,Manual,White,2020,1197,18,4,673275,3,Available
+9598,Hummer,EV,Crossover,EV,Automatic,White,2023,0,465,5,3758540,0,Out of Stock
+3342,Audi,A6,Sedan,Hybrid,Manual,Grey,2024,3996,16,4,1932031,10,Available
+9691,Isuzu,D-Max,Crossover,Diesel,Automatic,Blue,2020,1197,14,4,2691557,0,Out of Stock
+3802,Toyota,Hilux,Crossover,Diesel,Automatic,White,2020,2993,11,4,4966736,10,Available
+2083,Volvo,S90,Sedan,Hybrid,Manual,Red,2019,1197,19,7,1875523,3,Available
+7550,Mazda,CX-5,Crossover,Petrol,Manual,Blue,2018,3996,15,4,1330220,8,Available
+9303,Volvo,XC60,SUV,Petrol,Manual,White,2022,2993,10,4,2757335,1,Available
+6714,Mitsubishi,Outlander,Crossover,Petrol,Manual,Blue,2024,1998,14,5,4059865,6,Available
+2507,Aston Martin,Vantage,Sport,Diesel,Manual,Black,2025,1998,15,4,7757101,2,Available
+8342,BMW,5 Series,Crossover,Diesel,Manual,Black,2021,1498,11,4,4195845,0,Out of Stock
+1690,GMC,Yukon,Crossover,Petrol,Automatic,Silver,2021,2993,16,5,3143537,6,Available
+3035,Honda,Amaze,Crossover,Diesel,Manual,Blue,2019,3996,16,5,3313145,2,Available
+7987,Kia,Seltos,Crossover,Petrol,Manual,Red,2022,3996,16,5,4968900,7,Available
+2785,Mini,Cooper,Convertible,EV,Manual,Silver,2018,0,448,7,10508948,5,Available
+7341,Honda,Civic,Sedan,EV,Automatic,White,2020,0,430,4,1144337,2,Available
+9103,Jaguar,XE,Crossover,Hybrid,Manual,Silver,2022,1498,15,7,4857178,6,Available
+6727,Mercedes,GLA,Crossover,Petrol,Manual,Grey,2018,2993,20,7,3528091,6,Available
+1322,Aston Martin,Vantage,Sport,EV,Manual,Silver,2023,0,410,7,11888920,1,Available
+8234,Jeep,Compass,SUV,Diesel,Manual,Black,2021,1498,17,4,4364587,2,Available
+2457,Hummer,H2,Crossover,Petrol,Manual,Silver,2024,1498,17,4,1710314,9,Available
+4845,Aston Martin,DB11,Crossover,Hybrid,Manual,White,2022,2993,11,4,4029491,8,Available
+1688,Mercedes,E-Class,Crossover,Diesel,Manual,Silver,2023,2993,17,7,1662176,0,Out of Stock
+4700,Toyota,Fortuner,SUV,Hybrid,Manual,Black,2022,1197,17,5,2402268,10,Available
+2946,Cadillac,Escalade,Crossover,Petrol,Automatic,Red,2025,1197,14,4,2195103,5,Available
+1257,Lexus,ES,Crossover,Diesel,Automatic,Red,2022,2993,18,4,1770433,2,Available
+6623,Jeep,Compass,SUV,EV,Automatic,Blue,2023,0,492,4,3345375,4,Available
+3545,Cadillac,XT5,Crossover,Hybrid,Manual,Blue,2022,1197,14,4,3706018,2,Available
+4021,Jeep,Compass,SUV,Hybrid,Manual,Blue,2021,3996,19,7,4012451,6,Available
+8609,Hummer,H2,Crossover,Petrol,Manual,Blue,2018,1498,18,4,1367195,9,Available
+4092,Aston Martin,Vantage,Sport,Diesel,Automatic,Blue,2022,2993,17,4,10652521,5,Available
+1693,Audi,A6,Sedan,Petrol,Manual,Grey,2018,1197,11,7,1388119,2,Available
+8554,Suzuki,Baleno,Hatchback,Diesel,Automatic,White,2022,1197,11,5,1193397,4,Available
+3389,Chevrolet,Beat,Crossover,EV,Automatic,Grey,2022,0,364,7,3609701,0,Out of Stock
+9218,Honda,Amaze,Crossover,Hybrid,Automatic,White,2020,1998,18,7,2196770,6,Available
+5912,Chevrolet,Cruze,Crossover,Hybrid,Automatic,Blue,2025,1197,15,4,1262402,7,Available
+2871,Citroen,C3,Crossover,Diesel,Manual,Blue,2022,1998,14,4,3530105,1,Available
+7284,Ford,EcoSport,Crossover,Hybrid,Manual,Silver,2018,2993,18,7,4969564,9,Available
+6721,Kia,Carnival,Crossover,Petrol,Manual,Blue,2019,3996,16,7,2717529,2,Available
+4833,Nissan,Kicks,Crossover,EV,Manual,Red,2020,0,441,7,2068116,5,Available
+6539,Volvo,XC40,Crossover,Diesel,Automatic,Grey,2024,1998,19,5,1306160,1,Available
+4720,Citroen,C3,Crossover,Diesel,Manual,Blue,2024,3996,15,4,1492549,6,Available
+1890,Suzuki,Baleno,Hatchback,EV,Manual,Grey,2018,0,332,4,789729,6,Available
+2105,Kia,Carnival,Crossover,Hybrid,Manual,Blue,2025,1197,11,4,3075762,8,Available
+7847,Kia,Seltos,Crossover,Hybrid,Automatic,Blue,2024,2993,10,5,4247591,4,Available
+1594,Nissan,Kicks,Crossover,Petrol,Automatic,Grey,2019,1998,12,7,4882437,3,Available
+2844,Fiat,Linea,Crossover,Hybrid,Automatic,Silver,2019,1197,13,7,3994519,2,Available
+6854,Honda,City,Sedan,Diesel,Automatic,Blue,2019,1197,12,5,1657910,10,Available
+6895,Isuzu,MU-X,Crossover,EV,Manual,Blue,2019,0,409,5,2043144,5,Available
+3030,Volvo,S90,Sedan,Hybrid,Automatic,White,2022,1197,11,5,2313616,1,Available
+1091,Hummer,EV,Crossover,Petrol,Manual,Grey,2021,1498,19,7,2835814,6,Available
+6119,Hummer,EV,Crossover,Petrol,Automatic,White,2020,3996,17,4,4276945,8,Available
+2953,Audi,A4,Crossover,EV,Manual,Blue,2023,0,430,5,1767345,2,Available
+1271,Audi,A4,Crossover,Diesel,Automatic,Grey,2025,1197,10,7,2720035,5,Available
+7745,Hyundai,i20,Hatchback,Petrol,Manual,White,2021,1498,10,4,530727,9,Available
+9302,Land Rover,Discovery,Crossover,Diesel,Manual,Black,2021,1197,11,4,2194484,0,Out of Stock
+9337,Volvo,S90,Sedan,Petrol,Automatic,Silver,2019,3996,16,7,1129306,1,Available
+8979,Volkswagen,Polo,Hatchback,Hybrid,Manual,White,2024,1197,19,7,514926,7,Available
+8327,Hyundai,Venue,Crossover,Petrol,Manual,Black,2018,2993,10,7,4946201,3,Available
+9725,Honda,Civic,Sedan,Diesel,Manual,Grey,2024,1197,19,4,2432361,2,Available
+6628,Jaguar,XF,Crossover,Hybrid,Manual,White,2021,3996,13,7,1420305,3,Available
+7092,Isuzu,D-Max,Crossover,Petrol,Automatic,Grey,2022,1998,11,7,4442609,8,Available
+5344,GMC,Sierra,Crossover,Petrol,Manual,Silver,2022,2993,19,7,1308575,1,Available
+2940,GMC,Yukon,Crossover,EV,Manual,Red,2019,0,307,7,4732768,7,Available
+2955,Bentley,Bentayga,Crossover,EV,Automatic,Blue,2023,0,412,7,1910609,0,Out of Stock
+2729,GMC,Sierra,Crossover,Petrol,Automatic,Grey,2022,2993,14,4,4056500,1,Available
+8859,Fiat,Punto,Crossover,Petrol,Automatic,Silver,2020,1197,17,4,3436005,1,Available
+3009,GMC,Sierra,Crossover,Diesel,Manual,Silver,2025,1498,18,4,4877277,8,Available
+1207,Mini,Cooper,Convertible,Petrol,Automatic,Silver,2018,1498,13,4,12825441,9,Available
+3665,Isuzu,D-Max,Crossover,Hybrid,Automatic,Grey,2021,1498,13,7,4735897,6,Available
+3789,Citroen,C3,Crossover,Petrol,Manual,Black,2022,2993,13,7,1234287,9,Available
+1943,Honda,Amaze,Crossover,Petrol,Manual,Silver,2022,1197,17,5,1561432,3,Available
+2264,Cadillac,Escalade,Crossover,Petrol,Automatic,White,2018,2993,15,4,3248114,7,Available
+2021,Ford,EcoSport,Crossover,Hybrid,Manual,White,2023,1998,20,7,4297337,10,Available
+8048,Mazda,CX-5,Crossover,Diesel,Automatic,Red,2021,1498,14,4,4258277,0,Out of Stock
+4174,Land Rover,Discovery,Crossover,Diesel,Manual,Blue,2018,2993,13,7,4355997,5,Available
+1132,Isuzu,D-Max,Crossover,Hybrid,Automatic,White,2025,1197,10,4,4155899,6,Available
+8996,Isuzu,D-Max,Crossover,Hybrid,Automatic,Silver,2018,1998,20,4,2860921,3,Available
+3367,Nissan,Magnite,Crossover,Diesel,Automatic,Blue,2023,1998,10,7,1607542,10,Available
+6268,Volvo,XC60,SUV,EV,Automatic,Silver,2024,0,351,7,4740981,6,Available
+1178,Ford,Endeavour,Crossover,Hybrid,Manual,Grey,2021,1498,13,4,2727223,4,Available
+9243,Jeep,Compass,SUV,Petrol,Manual,Blue,2019,3996,12,7,3772404,3,Available
+7567,Maserati,Levante,Crossover,EV,Manual,Black,2021,0,460,5,3912566,5,Available
+4284,GMC,Sierra,Crossover,Hybrid,Automatic,Grey,2025,1197,17,7,4188292,4,Available
+4299,Mercedes,GLA,Crossover,Hybrid,Automatic,Red,2024,1197,19,7,4572711,0,Out of Stock
+9827,Honda,CR-V,Crossover,EV,Manual,White,2021,0,458,5,1479319,3,Available
+2060,Hyundai,Venue,Crossover,Hybrid,Automatic,Grey,2025,3996,15,7,2466223,0,Out of Stock
+7582,Renault,Duster,Crossover,Hybrid,Manual,Grey,2021,1498,12,4,4964155,7,Available
+3501,Hummer,EV,Crossover,Diesel,Manual,Blue,2023,2993,17,4,3980658,9,Available
+1018,Honda,Civic,Sedan,Hybrid,Manual,Silver,2021,3996,11,7,2287345,0,Out of Stock
+7546,Toyota,Fortuner,SUV,Hybrid,Automatic,White,2023,1197,11,7,4989853,6,Available
+7224,BMW,X5,Crossover,Petrol,Manual,Grey,2024,2993,15,7,1493976,0,Out of Stock
+9618,Hummer,EV,Crossover,Diesel,Manual,Black,2025,2993,17,4,2642686,10,Available
+3340,Audi,A4,Crossover,Hybrid,Automatic,Grey,2021,1998,15,4,3790867,5,Available
+3753,Fiat,Linea,Crossover,Petrol,Manual,Blue,2024,3996,17,7,1614970,9,Available
+5071,Chevrolet,Beat,Crossover,Hybrid,Automatic,White,2020,1197,17,7,4474229,0,Out of Stock
+3107,Citroen,C3,Crossover,Diesel,Manual,Grey,2022,1498,19,4,3329453,4,Available
+1822,Volvo,XC40,Crossover,EV,Manual,Blue,2020,0,313,4,2066880,8,Available
+7243,Jaguar,XE,Crossover,Hybrid,Manual,White,2023,2993,19,4,4093044,10,Available
+2122,Honda,Amaze,Crossover,Hybrid,Automatic,Grey,2019,1498,11,5,2737539,3,Available
+9581,Mini,Cooper,Convertible,Hybrid,Manual,Grey,2023,1998,19,5,5872456,0,Out of Stock
+4382,Jaguar,XF,Crossover,Diesel,Manual,Blue,2025,1998,15,5,4623946,2,Available
+4430,Volkswagen,Passat,Crossover,Diesel,Automatic,Black,2021,1197,19,5,2123525,1,Available
+8828,Hyundai,Creta,SUV,EV,Manual,Red,2024,0,342,7,1592985,9,Available
+3941,Bentley,Continental,Crossover,Hybrid,Manual,Red,2018,3996,20,5,2530876,6,Available
+7872,Volvo,XC40,Crossover,Hybrid,Automatic,White,2021,1998,13,7,1317709,1,Available
+8577,Jaguar,F-Pace,Crossover,Hybrid,Manual,Silver,2021,3996,19,4,2329595,0,Out of Stock
+1023,Kia,EV6,Crossover,Petrol,Automatic,Grey,2024,1197,10,4,2248371,5,Available
+8122,Isuzu,D-Max,Crossover,Diesel,Automatic,Blue,2019,1197,20,7,3871775,2,Available
+3456,BMW,M5,Sedan,Diesel,Automatic,Green,2023,3350,9,2,17562860,1,Available

@@ -1,0 +1,9 @@
+===== CAR SHOWROOM INVOICE =====
+Sale ID: 1776300280
+Customer ID: 7586
+Car ID: 3234
+
+Price: 10987897
+GST: 1977821.46
+Discount: 13567
+Final Price: 12952151.46
